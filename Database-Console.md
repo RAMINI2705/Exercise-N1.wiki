@@ -1,6 +1,7 @@
 ### **1.Sign in to your MongoDB Atlas account using the URL https://account.mongodb.com/account/login**
 
-### **2. Click on create a new cluster, then a new cluster would get created for the project**
+### **2. Click on create a new cluster, then a new cluster would get created for the project**![](https://drive.google.com/file/d/1kOe032LoY_uG9l5dBFfj2Pfy-164aLJJ/view)
+
 ### **3. Below is the cluster created. Now click on Connect.**
 ### **4. After clicking on connect, the below window appears. Click on connect your application.**
 
